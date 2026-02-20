@@ -1,0 +1,9 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+#prayerTimes h3 {
+  margin-top: 15px;
+  font-size: 1.3rem;
+  color: #2c3e50;
+}

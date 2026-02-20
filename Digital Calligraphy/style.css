@@ -1,0 +1,10 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+#calligraphyCanvas {
+  width: 100%;
+  max-width: 800px;
+  height: 500px;
+  cursor: crosshair;
+}

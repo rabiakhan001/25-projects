@@ -1,0 +1,51 @@
+body {
+    background: linear-gradient(135deg, #f8f9ff, #eef2ff);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Game Card */
+.game-card {
+    border-radius: 22px;
+    width: 100%;
+    max-width: 520px;
+}
+
+/* Game Board */
+.game-board {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    max-width: 420px;
+    background: #ffffff;
+    border-radius: 18px;
+    display: grid;
+    grid-template-columns: repeat(20, 1fr);
+    grid-template-rows: repeat(20, 1fr);
+    box-shadow: inset 0 0 12px rgba(0,0,0,0.08);
+    position: relative;
+}
+
+/* Snake */
+.snake {
+    background: linear-gradient(135deg, #198754, #20c997);
+    border-radius: 6px;
+}
+
+/* Food */
+.food {
+    background: #dc3545;
+    border-radius: 50%;
+}
+
+/* Pause Overlay */
+.pause-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(255,255,255,0.85);
+    border-radius: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+    text-align: center;
+}

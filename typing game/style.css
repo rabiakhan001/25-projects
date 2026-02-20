@@ -1,0 +1,43 @@
+body {
+  background: #f4f6fb;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.game-box {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  height: 350px;
+  background: white;
+  border-radius: 15px;
+  border: 2px solid #ddd;
+  overflow: hidden;
+  box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+}
+
+.word {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #5b6cff;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+#wordInput {
+  max-width: 400px;
+}
+
+.game-over {
+  background: rgba(0,0,0,0.8);
+  color: white;
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}

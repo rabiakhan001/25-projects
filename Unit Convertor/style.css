@@ -1,0 +1,21 @@
+body {
+    background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.converter-card {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 20px;
+}
+
+.card h2 {
+    font-weight: bold;
+}
+
+.result h5 {
+    background: #f1f5ff;
+    padding: 15px;
+    border-radius: 12px;
+    color: #333;
+}

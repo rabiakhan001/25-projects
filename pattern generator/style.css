@@ -1,0 +1,11 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+#patternCanvas {
+  width: 100%;
+  max-width: 800px;
+  height: 500px;
+  display: block;
+  margin: auto;
+}

@@ -1,0 +1,53 @@
+body {
+    background: linear-gradient(135deg, #eef2ff, #f8f9ff);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Card */
+.game-card {
+    width: 360px;
+    border-radius: 22px;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Score box */
+.score-box {
+    background: #f6f7fb;
+    border-radius: 14px;
+    padding: 12px 0;
+}
+
+/* Buttons */
+.choice-btn {
+    font-size: 34px;
+    background: #ffffff;
+    border: none;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.12);
+    transition: all 0.25s ease;
+}
+
+.choice-btn:hover {
+    transform: scale(1.15) rotate(5deg);
+    background: #e9ecef;
+}
+
+/* Result text */
+.result-text {
+    min-height: 24px;
+    font-weight: 600;
+}

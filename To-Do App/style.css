@@ -1,0 +1,32 @@
+body {
+    background: linear-gradient(135deg, #f8f9ff, #eef2ff);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.todo-card {
+    border-radius: 20px;
+    background: #ffffff;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.list-group-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #6c757d;
+}

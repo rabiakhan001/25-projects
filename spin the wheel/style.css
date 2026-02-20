@@ -1,0 +1,51 @@
+body {
+  background: #f4f6fb;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Wheel Container */
+.wheel-container {
+  position: relative;
+  width: 320px;
+  height: 320px;
+}
+
+/* Wheel */
+.wheel {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 12px solid #fff;
+  background: conic-gradient(
+    #ff7675 0deg 60deg,
+    #74b9ff 60deg 120deg,
+    #55efc4 120deg 180deg,
+    #ffeaa7 180deg 240deg,
+    #a29bfe 240deg 300deg,
+    #fab1a0 300deg 360deg
+  );
+  transition: transform 4s cubic-bezier(0.17, 0.67, 0.12, 0.99);
+  box-shadow: 0 20px 30px rgba(0,0,0,0.15);
+}
+
+/* Pointer */
+.pointer {
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 30px;
+  color: #333;
+  z-index: 10;
+}
+
+/* Button */
+.btn-primary {
+  background: #5b6cff;
+  border: none;
+  border-radius: 8px;
+}
+
+.btn-primary:hover {
+  background: #4a5bdb;
+}

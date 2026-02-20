@@ -1,0 +1,61 @@
+body {
+  background: #f4f6fb; /* light tinted background */
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Headings */
+h1 {
+  color: #2c2f4a;
+}
+
+p {
+  color: #6c757d;
+}
+
+/* Generate Button */
+.btn-primary {
+  background-color: #5b6cff;
+  border: none;
+  border-radius: 8px;
+}
+
+.btn-primary:hover {
+  background-color: #4a5bdb;
+}
+
+/* Color Card */
+.color-card {
+  height: 180px;
+  border-radius: 16px;
+  cursor: pointer;
+  position: relative;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.color-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* HEX Badge */
+.hex-code {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  color: #333;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Copy Text */
+.copy-text {
+  font-size: 13px;
+  margin-top: 8px;
+  color: #888;
+}

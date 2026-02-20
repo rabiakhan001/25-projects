@@ -1,0 +1,30 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f2f5;
+}
+
+.recipe-card {
+  max-width: 500px;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #ff9966 0%, #ff5e62 100%);
+  color: white;
+  transition: transform 0.3s;
+}
+
+.recipe-card:hover {
+  transform: scale(1.05);
+}
+
+#recipe-name {
+  font-weight: 600;
+  margin-top: 15px;
+  font-size: 1.3rem;
+}
+
+#recipe-ingredients {
+  font-style: italic;
+}
+
+#recipe-instructions {
+  margin-top: 10px;
+}

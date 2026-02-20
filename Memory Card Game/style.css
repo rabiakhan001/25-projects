@@ -1,0 +1,75 @@
+body {
+    background: linear-gradient(135deg, #f8f9ff, #eef2ff);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.game-card {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 22px;
+}
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+/* Card */
+.card-item {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    perspective: 1000px;
+    cursor: pointer;
+}
+
+.card-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.card-item.flip .card-inner {
+    transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+    position: absolute;
+    inset: 0;
+    border-radius: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    backface-visibility: hidden;
+}
+
+/* Front */
+.card-front {
+    background: #0d6efd;
+    color: white;
+}
+
+/* Back */
+.card-back {
+    background: #ffffff;
+    transform: rotateY(180deg);
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Win Animation */
+.win-message {
+    margin-top: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #198754;
+    animation: pop 0.6s ease-in-out infinite alternate;
+}
+
+@keyframes pop {
+    from { transform: scale(1); }
+    to { transform: scale(1.1); }
+}

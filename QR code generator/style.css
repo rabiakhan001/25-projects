@@ -1,0 +1,9 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+#qrCode {
+  max-width: 100%;
+  height: auto;
+  display: none; /* Hide initially */
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Typing Falling Words Game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container text-center py-4">
+
+  <h1 class="fw-bold mb-2">⌨️ Typing Game</h1>
+  <p class="text-muted">Type the falling words before they reach bottom!</p>
+
+  <!-- Controls -->
+  <div class="d-flex justify-content-center gap-3 mb-3">
+    <select id="level" class="form-select w-auto">
+      <option value="3000">Easy</option>
+      <option value="2000">Medium</option>
+      <option value="1200">Hard</option>
+    </select>
+    <button class="btn btn-primary" onclick="startGame()">Start Game</button>
+  </div>
+
+  <!-- Score -->
+  <h4>Score: <span id="score">0</span></h4>
+
+  <!-- Game Area -->
+  <div class="game-box mx-auto mt-3" id="gameBox"></div>
+
+  <!-- Input -->
+  <input type="text" id="wordInput" class="form-control mt-3 mx-auto"
+         placeholder="Type here..." disabled>
+
+  <!-- Game Over -->
+  <div class="game-over d-none" id="gameOver">
+    <h2>💀 Game Over</h2>
+    <p>Your Score: <span id="finalScore"></span></p>
+    <button class="btn btn-danger" onclick="location.reload()">Restart</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
